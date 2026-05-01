@@ -1,0 +1,77 @@
+Importing submoduled environments...
+Submoduled environments not found. Skipping import.
+  [JAX] backend=gpu  NUM_ENVS=128  TEST_NUM_ENVS=2048
+
+============================================================
+  Worker: topology=ring  mode=halo_sparse  seed=2
+  num_agents=3  num_landmarks=1
+  JAX backend: gpu
+  total_steps=3,000,000  canon_interval=50,000
+============================================================
+
+  mode=halo_sparse  HIDDEN=128  BUFFER=8000  BATCH=32
+  NUM_ENVS=8  steps_per_update=208
+  full_num_updates=14423  chunk_updates=240
+  chunk_actual_steps=49,920  total_chunks=60
+  [ring/halo_sparse@seed2]  chunk   1/60  step=  49,920  (  1.7%)  canon=  -48.25  cov=0.009  suc=0.009  train_time=80.8s
+  [ring/halo_sparse@seed2]  chunk   2/60  step=  99,840  (  3.3%)  canon=  -25.02  cov=0.017  suc=0.017  train_time=45.0s
+  [ring/halo_sparse@seed2]  chunk   3/60  step= 149,760  (  5.0%)  canon=  -24.19  cov=0.032  suc=0.032  train_time=1.3s
+  [ring/halo_sparse@seed2]  chunk   4/60  step= 199,680  (  6.7%)  canon=  -26.09  cov=0.041  suc=0.041  train_time=1.7s
+  [ring/halo_sparse@seed2]  chunk   5/60  step= 249,600  (  8.3%)  canon=  -20.62  cov=0.122  suc=0.122  train_time=2.1s
+  [ring/halo_sparse@seed2]  chunk   6/60  step= 299,520  ( 10.0%)  canon=  -21.71  cov=0.156  suc=0.156  train_time=1.8s
+  [ring/halo_sparse@seed2]  chunk   7/60  step= 349,440  ( 11.6%)  canon=  -19.00  cov=0.208  suc=0.208  train_time=1.7s
+  [ring/halo_sparse@seed2]  chunk   8/60  step= 399,360  ( 13.3%)  canon=  -18.59  cov=0.185  suc=0.185  train_time=3.2s
+  [ring/halo_sparse@seed2]  chunk   9/60  step= 449,280  ( 15.0%)  canon=  -17.50  cov=0.223  suc=0.223  train_time=1.5s
+  [ring/halo_sparse@seed2]  chunk  10/60  step= 499,200  ( 16.6%)  canon=  -18.06  cov=0.219  suc=0.219  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  11/60  step= 549,120  ( 18.3%)  canon=  -15.09  cov=0.242  suc=0.242  train_time=1.1s
+  [ring/halo_sparse@seed2]  chunk  12/60  step= 599,040  ( 20.0%)  canon=  -15.16  cov=0.232  suc=0.232  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  13/60  step= 648,960  ( 21.6%)  canon=  -13.66  cov=0.205  suc=0.205  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  14/60  step= 698,880  ( 23.3%)  canon=  -12.69  cov=0.254  suc=0.254  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  15/60  step= 748,800  ( 25.0%)  canon=  -13.43  cov=0.243  suc=0.243  train_time=1.3s
+  [ring/halo_sparse@seed2]  chunk  16/60  step= 798,720  ( 26.6%)  canon=  -12.40  cov=0.264  suc=0.264  train_time=1.3s
+  [ring/halo_sparse@seed2]  chunk  17/60  step= 848,640  ( 28.3%)  canon=  -12.81  cov=0.236  suc=0.236  train_time=1.3s
+  [ring/halo_sparse@seed2]  chunk  18/60  step= 898,560  ( 30.0%)  canon=  -12.03  cov=0.314  suc=0.314  train_time=1.2s
+  [ring/halo_sparse@seed2]  chunk  19/60  step= 948,480  ( 31.6%)  canon=  -12.47  cov=0.237  suc=0.237  train_time=1.4s
+  [ring/halo_sparse@seed2]  chunk  20/60  step= 998,400  ( 33.3%)  canon=  -12.46  cov=0.198  suc=0.198  train_time=1.7s
+  [ring/halo_sparse@seed2]  chunk  21/60  step=1,048,320  ( 34.9%)  canon=  -11.29  cov=0.335  suc=0.335  train_time=2.3s
+  [ring/halo_sparse@seed2]  chunk  22/60  step=1,098,240  ( 36.6%)  canon=  -12.07  cov=0.209  suc=0.209  train_time=1.5s
+  [ring/halo_sparse@seed2]  chunk  23/60  step=1,148,160  ( 38.3%)  canon=  -12.74  cov=0.157  suc=0.157  train_time=1.0s
+  [ring/halo_sparse@seed2]  chunk  24/60  step=1,198,080  ( 39.9%)  canon=  -11.96  cov=0.339  suc=0.339  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  25/60  step=1,248,000  ( 41.6%)  canon=  -10.59  cov=0.385  suc=0.385  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  26/60  step=1,297,920  ( 43.3%)  canon=  -12.37  cov=0.275  suc=0.275  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  27/60  step=1,347,840  ( 44.9%)  canon=  -11.61  cov=0.236  suc=0.236  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  28/60  step=1,397,760  ( 46.6%)  canon=  -10.64  cov=0.350  suc=0.350  train_time=1.2s
+  [ring/halo_sparse@seed2]  chunk  29/60  step=1,447,680  ( 48.3%)  canon=  -10.80  cov=0.295  suc=0.295  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  30/60  step=1,497,600  ( 49.9%)  canon=  -10.43  cov=0.330  suc=0.330  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  31/60  step=1,547,520  ( 51.6%)  canon=  -10.08  cov=0.365  suc=0.365  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  32/60  step=1,597,440  ( 53.2%)  canon=   -9.78  cov=0.331  suc=0.331  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  33/60  step=1,647,360  ( 54.9%)  canon=  -12.19  cov=0.160  suc=0.160  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  34/60  step=1,697,280  ( 56.6%)  canon=  -10.21  cov=0.323  suc=0.323  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  35/60  step=1,747,200  ( 58.2%)  canon=   -9.80  cov=0.443  suc=0.443  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  36/60  step=1,797,120  ( 59.9%)  canon=  -10.33  cov=0.280  suc=0.280  train_time=2.4s
+  [ring/halo_sparse@seed2]  chunk  37/60  step=1,847,040  ( 61.6%)  canon=  -10.42  cov=0.315  suc=0.315  train_time=1.5s
+  [ring/halo_sparse@seed2]  chunk  38/60  step=1,896,960  ( 63.2%)  canon=  -11.37  cov=0.200  suc=0.200  train_time=1.0s
+  [ring/halo_sparse@seed2]  chunk  39/60  step=1,946,880  ( 64.9%)  canon=  -10.91  cov=0.181  suc=0.181  train_time=1.1s
+  [ring/halo_sparse@seed2]  chunk  40/60  step=1,996,800  ( 66.6%)  canon=   -8.79  cov=0.516  suc=0.516  train_time=1.2s
+  [ring/halo_sparse@seed2]  chunk  41/60  step=2,046,720  ( 68.2%)  canon=   -9.36  cov=0.508  suc=0.508  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  42/60  step=2,096,640  ( 69.9%)  canon=   -9.01  cov=0.497  suc=0.497  train_time=1.0s
+  [ring/halo_sparse@seed2]  chunk  43/60  step=2,146,560  ( 71.6%)  canon=   -9.04  cov=0.505  suc=0.505  train_time=3.3s
+  [ring/halo_sparse@seed2]  chunk  44/60  step=2,196,480  ( 73.2%)  canon=   -9.42  cov=0.426  suc=0.426  train_time=2.5s
+  [ring/halo_sparse@seed2]  chunk  45/60  step=2,246,400  ( 74.9%)  canon=   -8.67  cov=0.497  suc=0.497  train_time=1.3s
+  [ring/halo_sparse@seed2]  chunk  46/60  step=2,296,320  ( 76.5%)  canon=   -8.50  cov=0.519  suc=0.519  train_time=1.3s
+  [ring/halo_sparse@seed2]  chunk  47/60  step=2,346,240  ( 78.2%)  canon=   -9.11  cov=0.432  suc=0.432  train_time=1.1s
+  [ring/halo_sparse@seed2]  chunk  48/60  step=2,396,160  ( 79.9%)  canon=   -9.34  cov=0.380  suc=0.380  train_time=1.2s
+  [ring/halo_sparse@seed2]  chunk  49/60  step=2,446,080  ( 81.5%)  canon=   -8.77  cov=0.492  suc=0.492  train_time=1.4s
+  [ring/halo_sparse@seed2]  chunk  50/60  step=2,496,000  ( 83.2%)  canon=   -9.03  cov=0.475  suc=0.475  train_time=1.3s
+  [ring/halo_sparse@seed2]  chunk  51/60  step=2,545,920  ( 84.9%)  canon=   -8.46  cov=0.553  suc=0.553  train_time=1.6s
+  [ring/halo_sparse@seed2]  chunk  52/60  step=2,595,840  ( 86.5%)  canon=   -8.25  cov=0.585  suc=0.585  train_time=1.2s
+  [ring/halo_sparse@seed2]  chunk  53/60  step=2,645,760  ( 88.2%)  canon=   -9.07  cov=0.498  suc=0.498  train_time=1.6s
+  [ring/halo_sparse@seed2]  chunk  54/60  step=2,695,680  ( 89.9%)  canon=   -8.34  cov=0.564  suc=0.564  train_time=1.1s
+  [ring/halo_sparse@seed2]  chunk  55/60  step=2,745,600  ( 91.5%)  canon=   -8.70  cov=0.487  suc=0.487  train_time=1.4s
+  [ring/halo_sparse@seed2]  chunk  56/60  step=2,795,520  ( 93.2%)  canon=   -9.04  cov=0.525  suc=0.525  train_time=1.3s
+  [ring/halo_sparse@seed2]  chunk  57/60  step=2,845,440  ( 94.8%)  canon=   -9.17  cov=0.429  suc=0.429  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  58/60  step=2,895,360  ( 96.5%)  canon=  -13.76  cov=0.065  suc=0.065  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  59/60  step=2,945,280  ( 98.2%)  canon=   -8.83  cov=0.511  suc=0.511  train_time=0.9s
+  [ring/halo_sparse@seed2]  chunk  60/60  step=2,995,200  ( 99.8%)  canon=   -8.87  cov=0.457  suc=0.457  train_time=0.9s
+
+  ✓ Done: outcome_qgap/N3/ring/halo_sparse_seed2/canon_curve.json
